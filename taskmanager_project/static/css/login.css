@@ -32,7 +32,7 @@ body {
 
 /* --- Inputs (Text Fields) --- */
 input {
-    width: 100%; /* Fill the container */
+    width: 90%; /* Fill the container */
     padding: 15px; /* Larger hit area */
     margin: 15px 0;
     border-radius: 12px; /* More rounded corners */
